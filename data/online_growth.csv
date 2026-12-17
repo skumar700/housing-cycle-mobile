@@ -1,0 +1,63 @@
+company,fiscal_year,quarter,online_growth_pct,online_share_pct,note,source
+Home Depot,2019,1,23.0,8.9,,https://www.sec.gov/Archives/edgar/data/354950/000035495019000024/hd_10qx05052019.htm
+Home Depot,2019,2,20.1,8.9,,https://www.sec.gov/Archives/edgar/data/354950/000035495019000057/hd10q08042019.htm
+Home Depot,2019,3,21.9,8.9,,https://www.sec.gov/Archives/edgar/data/354950/000035495019000066/hd10q11032019.htm
+Home Depot,2019,4,20.8,,Excludes the extra week in the prior-year quarter,https://www.fool.com/earnings/call-transcripts/2020/02/25/home-depot-inc-hd-q4-2019-earnings-call-transcript.aspx
+Home Depot,2020,1,79,,Reported as 'over 79%',https://www.sec.gov/Archives/edgar/data/354950/000035495020000041/hd-20200503.htm
+Home Depot,2020,2,100,14.4,Reported as 'approximately',https://www.sec.gov/Archives/edgar/data/354950/000035495020000068/hd-20200802.htm
+Home Depot,2020,3,80,13.0,Reported as 'approximately',https://www.sec.gov/Archives/edgar/data/354950/000035495020000103/hd-20201101.htm
+Home Depot,2020,4,83,,Reported as 'approximately',https://www.fool.com/earnings/call-transcripts/2021/02/23/home-depot-hd-q4-2020-earnings-call-transcript/
+Home Depot,2021,1,27.1,14.3,,https://www.sec.gov/Archives/edgar/data/354950/000035495021000147/hd-20210502.htm
+Home Depot,2021,2,0,13.3,Reported as 'approximately flat',https://www.sec.gov/Archives/edgar/data/354950/000035495021000189/hd-20210801.htm
+Home Depot,2021,3,8.4,12.8,,https://www.sec.gov/Archives/edgar/data/354950/000035495021000234/hd-20211031.htm
+Home Depot,2021,4,6,,Reported as 'approximately',https://www.fool.com/earnings/call-transcripts/2022/02/22/home-depot-hd-q4-2021-earnings-call-transcript/
+Home Depot,2022,1,3.7,14.3,,https://www.sec.gov/Archives/edgar/data/354950/000035495022000158/hd-20220501.htm
+Home Depot,2022,2,12.0,13.9,,https://www.sec.gov/Archives/edgar/data/354950/000035495022000193/hd-20220731.htm
+Home Depot,2022,3,9.6,13.3,,https://www.sec.gov/Archives/edgar/data/354950/000035495022000239/hd-20221030.htm
+Home Depot,2022,4,4,,Reported as 'over 4%',https://www.fool.com/earnings/call-transcripts/2023/02/21/home-depot-hd-q4-2022-earnings-call-transcript/
+Home Depot,2023,1,-2.9,14.5,,https://www.sec.gov/Archives/edgar/data/354950/000035495023000144/hd-20230430.htm
+Home Depot,2023,2,1.2,14.4,,https://www.sec.gov/Archives/edgar/data/354950/000035495023000185/hd-20230730.htm
+Home Depot,2023,3,4.6,14.3,,https://www.sec.gov/Archives/edgar/data/354950/000035495023000240/hd-20231029.htm
+Home Depot,2023,4,2,,Reported as 'approximately',https://www.fool.com/earnings/call-transcripts/2024/02/20/home-depot-hd-q4-2023-earnings-call-transcript/
+Home Depot,2024,1,3.3,15.3,,https://www.sec.gov/Archives/edgar/data/354950/000035495024000152/hd-20240428.htm
+Home Depot,2024,2,3.9,14.9,,https://www.sec.gov/Archives/edgar/data/354950/000035495024000201/hd-20240728.htm
+Home Depot,2024,3,4.0,14.0,,https://www.sec.gov/Archives/edgar/data/354950/000035495024000240/hd-20241027.htm
+Home Depot,2024,4,9,,Excludes the 14th week; reported as 'approximately',https://www.fool.com/earnings/call-transcripts/2025/02/25/home-depot-hd-q4-2024-earnings-call-transcript/
+Home Depot,2025,1,10.9,15.5,8.3% on a comparable-week basis,https://www.sec.gov/Archives/edgar/data/354950/000035495025000165/hd-20250504.htm
+Home Depot,2025,2,10.1,15.6,11.5% on a comparable-week basis,https://www.sec.gov/Archives/edgar/data/354950/000035495025000217/hd-20250803.htm
+Home Depot,2025,3,11.4,15.2,11.0% on a comparable-week basis,https://www.sec.gov/Archives/edgar/data/354950/000162828025053868/hd-20251102.htm
+Home Depot,2025,4,11,,Reported as 'approximately',https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/reports-and-presentations/quarterly-earnings/hd-4q25-transcript.pdf
+Home Depot,2026,1,10.5,16.5,,https://www.sec.gov/Archives/edgar/data/354950/000162828026038247/hd-20260503.htm
+Home Depot,2026,2,11.0,16.6,,https://www.sec.gov/Archives/edgar/data/354950/000162828026058715/hd-20260802.htm
+Home Depot,2026,3,12.8,16.5,,https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm
+Lowe's,2019,1,16,,Lowes.com comparable sales,https://www.fool.com/earnings/call-transcripts/2019/05/22/lowes-companies-inc-low-q1-2019-earnings-call-tran.aspx
+Lowe's,2019,2,4,,Lowes.com comparable sales; 'approximately',https://www.fool.com/earnings/call-transcripts/2019/08/21/lowes-companies-inc-low-q2-2019-earnings-call-tran.aspx
+Lowe's,2019,3,3,,Lowes.com comparable sales; 'approximately',https://www.fool.com/earnings/call-transcripts/2019/11/20/lowes-companies-inc-low-q3-2019-earnings-call-tran.aspx
+Lowe's,2019,4,3,,Lowes.com comparable sales; 'approximately',https://www.fool.com/earnings/call-transcripts/2020/02/26/lowes-companies-inc-low-q4-2019-earnings-call-tran.aspx
+Lowe's,2020,1,80,,,https://www.sec.gov/Archives/edgar/data/60667/000006066720000080/exhibit991_05012020.htm
+Lowe's,2020,2,135,,,https://www.sec.gov/Archives/edgar/data/60667/000006066720000134/exhibit991-07312020.htm
+Lowe's,2020,3,106,,,https://www.sec.gov/Archives/edgar/data/60667/000006066720000170/exhibit991-10302020.htm
+Lowe's,2020,4,121,,,https://www.fool.com/earnings/call-transcripts/2021/02/24/lowes-low-q4-2020-earnings-call-transcript/
+Lowe's,2021,1,36.5,,,https://www.fool.com/earnings/call-transcripts/2021/05/19/lowes-low-q1-2021-earnings-call-transcript/
+Lowe's,2021,2,7,,,https://www.sec.gov/Archives/edgar/data/60667/000006066721000145/exhibit991-07302021.htm
+Lowe's,2021,3,25,,,https://www.fool.com/earnings/call-transcripts/2021/11/18/lowes-low-q3-2021-earnings-call-transcript/
+Lowe's,2021,4,11.5,,,https://www.fool.com/earnings/call-transcripts/2022/02/23/lowes-low-q4-2021-earnings-call-transcript/
+Lowe's,2022,1,2,,,https://www.fool.com/earnings/call-transcripts/2022/05/19/lowes-low-q1-2022-earnings-call-transcript/
+Lowe's,2022,2,7,,,https://www.fool.com/earnings/call-transcripts/2022/08/17/lowes-low-q2-2022-earnings-call-transcript/
+Lowe's,2022,3,12,,,https://www.sec.gov/Archives/edgar/data/60667/000006066722000166/exhibit991-10282022.htm
+Lowe's,2022,4,5,,,https://www.fool.com/earnings/call-transcripts/2023/03/01/lowes-companies-low-q4-2022-earnings-call-transcri/
+Lowe's,2023,1,6,,Online comparable sales,https://www.fool.com/earnings/call-transcripts/2023/05/23/lowes-companies-low-q1-2023-earnings-call-transcri/
+Lowe's,2023,2,6.9,,Online comparable sales,https://www.fool.com/earnings/call-transcripts/2023/08/22/lowes-companies-low-q2-2023-earnings-call-transcri/
+Lowe's,2023,3,-4,,,https://www.fool.com/earnings/call-transcripts/2023/11/21/lowes-companies-low-q3-2023-earnings-call-transcri/
+Lowe's,2023,4,0,,Online comparable sales 'flat',https://www.fool.com/earnings/call-transcripts/2024/02/27/lowes-companies-low-q4-2023-earnings-call-transcri/
+Lowe's,2024,1,1,,Reported as 'approximately',https://www.fool.com/earnings/call-transcripts/2024/05/21/lowes-companies-low-q1-2024-earnings-call-transcri/
+Lowe's,2024,2,2.9,,Online comparable sales,https://www.fool.com/earnings/call-transcripts/2024/08/20/lowes-companies-low-q2-2024-earnings-call-transcri/
+Lowe's,2024,3,6,,Online comparable sales,https://www.fool.com/earnings/call-transcripts/2024/11/19/lowes-companies-low-q3-2024-earnings-call-transcri/
+Lowe's,2024,4,9.5,,,https://www.fool.com/earnings/call-transcripts/2025/02/26/lowes-companies-low-q4-2024-earnings-call-transcri/
+Lowe's,2025,1,6,,,https://www.fool.com/earnings/call-transcripts/2025/05/21/lowes-low-q1-2025-earnings-call-transcript/
+Lowe's,2025,2,7.5,,,https://www.fool.com/earnings/call-transcripts/2025/08/20/lowes-low-q2-2025-earnings-call-transcript/
+Lowe's,2025,3,11.4,,,https://www.sec.gov/Archives/edgar/data/60667/000006066725000203/exhibit991-10312025.htm
+Lowe's,2025,4,10.5,,,https://www.fool.com/earnings/call-transcripts/2026/05/13/lowes-low-q4-2026-earnings-transcript/
+Lowe's,2026,1,15.5,,,https://www.sec.gov/Archives/edgar/data/60667/000006066726000062/exhibit991-05012026.htm
+Lowe's,2026,2,15.7,,,https://www.sec.gov/Archives/edgar/data/60667/000006066726000113/exhibit991-07312026.htm
+Lowe's,2026,3,17.4,,,https://www.sec.gov/Archives/edgar/data/60667/000006066726000126/exhibit991-10302026.htm
